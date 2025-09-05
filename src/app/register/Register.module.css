@@ -1,0 +1,4 @@
+.wrapper { width:100%; max-width:440px; }
+.title { margin-bottom:1rem; font-size:1.45rem; font-weight:600; letter-spacing:.5px; }
+.error { color:var(--color-danger); font-size:13px; }
+.info { font-size:13.5px; line-height:1.5; }
